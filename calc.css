@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+p{
+    color: white;
+}
+
+#calculator{
+    background-color: rgb(4, 6, 36);
+    width: max-content;
+    height: max-content;
+    margin: 100px 100px 0 200px;
+    padding: 10px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+#first-row-btn button{
+    background-color:  rgb(211, 210, 210);
+    color: white;
+    width: 60px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 3px;
+}
+
+
+#first-row-btn #replay{
+    border-radius: 50%;
+    background-color:  rgb(211, 210, 210);
+    height: 60px;
+    width: 65px;
+    align-items: center;
+}
+
+#screen{
+    background-color: darkolivegreen;
+    padding: 7px;
+    margin-bottom: 8px;
+    text-align: right;
+}
+#second-row-btn button{
+    background-color: grey;
+    color: white;
+    width: 77px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#third-row-btn  button{
+    background-color: grey;
+    color: white;
+    width: 50px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#fourth-row-btn button{
+    background-color: grey;
+    color: white;
+    width: 50px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#fifth-row-btn button{
+    background-color: grey;
+    color: white;
+    width: 50px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+
+#sixth-row-btn button{
+    background-color:  rgb(211, 210, 210);
+    color: white;
+    width: 61px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#sixth-row-btn #DEL{
+    background-color: red;
+}
+
+#sixth-row-btn #AC{
+    background-color: red;
+}
+
+#seventh-row-btn button{
+    background-color:   rgb(211, 210, 210);
+    color: white;
+    width: 61px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#eighth-row-btn button{
+    background-color:   rgb(211, 210, 210);
+    color: white;
+    width: 61px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
+
+#ninth-row-btn button{
+    background-color:   rgb(211, 210, 210);
+    color: white;
+    width: 61px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 3px;
+    margin-bottom: 8px;
+}
